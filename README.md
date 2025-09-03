@@ -28,5 +28,5 @@ Clone the repository and open the files in your browser:
 リポジトリをクローンし、ブラウザでファイルを開いてください。  
 
 ```bash
-git clone https://github.com/batuhanfkose/BlogForge.git
+git clone https://github.com/batuhanfkose/BlogForge-project.git
 cd BlogForge
