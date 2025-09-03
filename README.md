@@ -3,8 +3,10 @@
 BlogForge is a simple blog project developed for the **Software Installation** course.  
 The goal is to practice setup, configuration, and basic software development processes.
 
-BlogForge（ブログフォージ）は、**ソフトウェアインストール**の授業で開発されたシンプルなブログプロジェクトです。  
-目的は、セットアップ・環境構築・基本的なソフトウェア開発プロセスを実践的に学ぶことです。
+BlogForge（ブログフォージ）は、**ソフトウェアインストール**の
+授業で開発されたシンプルなブログプロジェクトです。  
+目的は、セットアップ・環境構築・基本的なソフトウェア
+開発プロセスを実践的に学ぶことです。
 
 ---
 
