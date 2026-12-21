@@ -373,27 +373,27 @@
         
 
 			<div class="signup"><label for="chk" aria-hidden="true"><h6>登録（デモ）</h6>  </label> 
-				<form class="boxeye">
+				<form class="boxeye" onsubmit="return false;" autocomplete="off">
 					
 
       
 
 
    
-					<input type="text" name="txt" placeholder="ユーザー名" required>
-					<input type="email" name="email" placeholder="メールアドレス" required>
-					<input type="password" name="pswd" placeholder="パスワード" required>
-					<button>登録 </button>
+					<input type="text" placeholder="ユーザー名" disabled>
+					<input type="email" placeholder="メールアドレス" disabled>
+					<input type="password" placeholder="パスワード" disabled>
+					<button type="button" disabled>登録 </button>
 				</form>
 			</div>
 
 			<div class="login">
-				<form class="boxeye">
+				<form class="boxeye" onsubmit="return false;" autocomplete="off">
 					<label for="chk" aria-hidden="true">ログイン（デモ）</label>
-					<input type="email2" name="email" placeholder="メールアドレス" required>
-					<input type="password2" name="pswd" placeholder="パスワード" required>
+					<input type="email" placeholder="メールアドレス" disabled>
+					<input type="password" placeholder="パスワード" disabled>
                     
-								<button class="button2">ログイン</button> 
+								<button class="button2" type="button" disabled>ログイン</button> 
 				</form>
 			</div>
 	</div>
@@ -458,17 +458,17 @@ toggle.onclick=function(){
 
 				</div>
 				<div class="col-md-4 to-animate">
-                          	    <form class="boxey" action="index.html" method="post">
+                          	    <form class="boxey" onsubmit="return false;" autocomplete="off">
    <div id="containert2">
 
       <h6>お問い合わせフォーム（デモ）</h6> 
 
 
     </div>
- 								 <input type="text" name="" placeholder="氏名">
- 								 <input type="text" name="" placeholder="メールアドレス">
-                                 <input type="textarea" name="" placeholder="メッセージ">
- 								 <input type="submit" name="" value="送信">
+ 								 <input type="text" placeholder="氏名" disabled>
+ 								 <input type="text" placeholder="メールアドレス" disabled>
+                                 <input type="text" placeholder="メッセージ" disabled>
+ 								 <input type="button" value="送信" disabled>
 </form>
         
 				</div>
