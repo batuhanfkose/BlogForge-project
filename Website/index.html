@@ -373,27 +373,27 @@
         
 
 			<div class="signup"><label for="chk" aria-hidden="true"><h6>Sign Up (Demo)</h6>  </label> 
-				<form class="boxeye">
+				<form class="boxeye" onsubmit="return false;" autocomplete="off">
 					
 
       
 
 
    
-					<input type="text" name="txt" placeholder="User name" required>
-					<input type="email" name="email" placeholder="Email" required>
-					<input type="password" name="pswd" placeholder="Password" required>
-					<button>Sign Up </button>
+					<input type="text" placeholder="User name" disabled>
+					<input type="email" placeholder="Email" disabled>
+					<input type="password" placeholder="Password" disabled>
+					<button type="button" disabled>Sign Up </button>
 				</form>
 			</div>
 
 			<div class="login">
-				<form class="boxeye">
+				<form class="boxeye" onsubmit="return false;" autocomplete="off">
 					<label for="chk" aria-hidden="true">Sign In (Demo)</label>
-					<input type="email2" name="email" placeholder="Email" required>
-					<input type="password2" name="pswd" placeholder="Password" required>
+					<input type="email" placeholder="Email" disabled>
+					<input type="password" placeholder="Password" disabled>
                     
-								<button class="button2">Sign In</button> 
+								<button class="button2" type="button" disabled>Sign In</button> 
 				</form>
 			</div>
 	</div>
@@ -458,17 +458,17 @@ toggle.onclick=function(){
 
 				</div>
 				<div class="col-md-4 to-animate">
-                          	    <form class="boxey" action="index.html" method="post">
+                          	    <form class="boxey" onsubmit="return false;" autocomplete="off">
    <div id="containert2">
 
       <h6>Contact Form (Demo)</h6> 
 
 
     </div>
- 								 <input type="text" name="" placeholder="Full Name">
- 								 <input type="text" name="" placeholder="Email">
-                                 <input type="textarea" name="" placeholder="Your Message">
- 								 <input type="submit" name="" value="Send">
+ 								 <input type="text" placeholder="Full Name" disabled>
+ 								 <input type="text" placeholder="Email" disabled>
+                                 <input type="text" placeholder="Your Message" disabled>
+ 								 <input type="button" value="Send" disabled>
 </form>
         
 				</div>
