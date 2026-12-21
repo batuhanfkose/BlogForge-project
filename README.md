@@ -1,32 +1,28 @@
 # BlogForge
 
-BlogForge is a simple blog project developed for the **Software Installation** course.  
-The goal is to practice setup, configuration, and basic software development processes.
+A static website project created for a software installation course. It explores responsive web layouts, frontend organization and visual design.
 
-BlogForge（ブログフォージ）は、**ソフトウェアインストール**の授業で開発されたシンプルなブログプロジェクトです。  
-目的は、セットアップ・環境構築・基本的なソフトウェア開発プロセスを実践的に学ぶことです。
+## Features
 
----
+- Responsive landing page and navigation
+- Project and service presentation sections
+- HTML and CSS components with JavaScript interactions
 
-## 📌 Features / 機能
-- Simple blog interface / シンプルなブログ画面  
-- Add and list posts (with sample data) / 投稿の追加と一覧表示（サンプルデータ使用）  
-- Responsive design / レスポンシブデザイン  
-- Basic frontend structure / 基本的なフロントエンド構造  
+## Technology
 
----
+HTML5 · CSS3 / Sass · JavaScript
 
-## 🛠️ Technologies / 使用技術
-- HTML5  
-- CSS3  
-- JavaScript  
+## View locally
 
----
-
-## ⚙️ Installation / インストール方法
-Clone the repository and open the files in your browser:  
-リポジトリをクローンし、ブラウザでファイルを開いてください。  
-
-```bash
+```sh
 git clone https://github.com/batuhanfkose/BlogForge-project.git
-cd BlogForge
+cd BlogForge-project
+```
+
+Open [Website/index.html](Website/index.html) in a browser. This is a frontend demonstration; it does not include a production backend.
+
+## 日本語
+
+BlogForgeは、ソフトウェア環境構築の授業で制作した静的Webサイトです。レスポンシブデザイン、画面構成、HTML・CSS・JavaScriptによるフロントエンド開発を学ぶことを目的としています。
+
+ブラウザで `Website/index.html` を開いて確認できます。バックエンドは実装されていません。
